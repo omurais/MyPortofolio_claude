@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Frontend Engineer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="nav__logo">T.Portfolio</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <ul class="nav__list">
+        <li><a href="#about"   class="nav__link">About</a></li>
+        <li><a href="#skills"  class="nav__link">Skills</a></li>
+        <li><a href="#works"   class="nav__link">Works</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__content">
+      <span class="hero__badge">Frontend Engineer</span>
+      <h1 class="hero__title">
+        こんにちは。<br>
+        フロントエンドエンジニアの<br>
+        <span class="hero__name">山田 太郎</span>です。
+      </h1>
+      <p class="hero__desc">
+        HTML・CSS・JavaScriptを使い、見た目が美しく使いやすいWebサイトを制作しています。
+        現在、積極的に就職・転職活動中です。お気軽にご連絡ください。
+      </p>
+      <div class="hero__btns">
+        <a href="#works"   class="btn btn--primary">Works を見る</a>
+        <a href="#contact" class="btn btn--outline">お問い合わせ</a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="hero__avatar-ring">
+        <div class="hero__avatar-inner">
+          <div class="placeholder placeholder--circle">Photo</div>
+        </div>
+      </div>
+      <div class="hero__badge-float hero__badge-float--html">HTML5</div>
+      <div class="hero__badge-float hero__badge-float--css">CSS3</div>
+      <div class="hero__badge-float hero__badge-float--js">JS</div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <h2 class="section__title">About <span>Me</span></h2>
+      <div class="about__inner">
+        <div class="about__img-wrap">
+          <div class="placeholder placeholder--rect">Photo</div>
+        </div>
+        <div class="about__body">
+          <h3 class="about__subtitle">駆け出しフロントエンドエンジニア</h3>
+          <p>
+            Webデザインとプログラミングに魅了され、独学でHTML・CSS・JavaScriptを習得しました。
+            美しいUIと使いやすいUXを両立したWebサイト制作を得意としています。
+          </p>
+          <p>
+            現在はReactの学習にも取り組んでおり、モダンなフロントエンド技術のスキルアップに励んでいます。
+            チームでの開発に貢献したく、積極的にお仕事の機会を探しています。
+          </p>
+          <ul class="about__meta">
+            <li>
+              <span class="about__meta-label">所在地</span>
+              <span class="about__meta-value">東京都</span>
+            </li>
+            <li>
+              <span class="about__meta-label">経験</span>
+              <span class="about__meta-value">独学 1年</span>
+            </li>
+            <li>
+              <span class="about__meta-label">状況</span>
+              <span class="about__meta-value">転職活動中</span>
+            </li>
+            <li>
+              <span class="about__meta-label">趣味</span>
+              <span class="about__meta-value">デザイン・読書</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills section section--dark">
+    <div class="container">
+      <h2 class="section__title section__title--light">My <span class="section__title-accent">Skills</span></h2>
+
+      <div class="skills__grid">
+
+        <div class="skill-card">
+          <div class="skill-card__icon skill-card__icon--html">HTML5</div>
+          <div class="skill-card__body">
+            <div class="skill-card__header">
+              <h3>HTML5</h3>
+              <span class="skill-card__pct">85%</span>
+            </div>
+            <p>セマンティックなマークアップ・アクセシビリティを意識したコーディング</p>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" style="--w:85%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon skill-card__icon--css">CSS3</div>
+          <div class="skill-card__body">
+            <div class="skill-card__header">
+              <h3>CSS3</h3>
+              <span class="skill-card__pct">80%</span>
+            </div>
+            <p>Flexbox / Grid・アニメーション・レスポンシブデザイン</p>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" style="--w:80%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon skill-card__icon--js">JS</div>
+          <div class="skill-card__body">
+            <div class="skill-card__header">
+              <h3>JavaScript</h3>
+              <span class="skill-card__pct">65%</span>
+            </div>
+            <p>ES6+・DOM操作・非同期処理（Promise / async-await）</p>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" style="--w:65%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon skill-card__icon--react">Re</div>
+          <div class="skill-card__body">
+            <div class="skill-card__header">
+              <h3>React</h3>
+              <span class="skill-card__pct">40%</span>
+            </div>
+            <p>コンポーネント設計・Hooks・現在学習中</p>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" style="--w:40%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon skill-card__icon--git">Git</div>
+          <div class="skill-card__body">
+            <div class="skill-card__header">
+              <h3>Git</h3>
+              <span class="skill-card__pct">60%</span>
+            </div>
+            <p>バージョン管理・ブランチ運用・Pull Request</p>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" style="--w:60%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon skill-card__icon--figma">Fig</div>
+          <div class="skill-card__body">
+            <div class="skill-card__header">
+              <h3>Figma</h3>
+              <span class="skill-card__pct">50%</span>
+            </div>
+            <p>デザインカンプの読み取り・簡単なUI制作</p>
+            <div class="skill-bar">
+              <div class="skill-bar__fill" style="--w:50%"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORKS ===== -->
+  <section id="works" class="works section">
+    <div class="container">
+      <h2 class="section__title">My <span>Works</span></h2>
+
+      <div class="works__grid">
+
+        <article class="work-card">
+          <div class="work-card__img placeholder placeholder--work placeholder--blue">
+            <span>Project Image</span>
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3 class="work-card__title">レストラン紹介サイト</h3>
+            <p class="work-card__desc">
+              地域のレストランをモチーフにした架空のWebサイト。スクロールアニメーションと
+              レスポンシブデザインを丁寧に実装しました。
+            </p>
+            <a href="#" class="work-card__link">詳細を見る &rarr;</a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card__img placeholder placeholder--work placeholder--purple">
+            <span>Project Image</span>
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+            <h3 class="work-card__title">商品紹介 LP</h3>
+            <p class="work-card__desc">
+              商品紹介のランディングページ。デザインカンプをもとにピクセルパーフェクトな
+              コーディングを意識して制作しました。
+            </p>
+            <a href="#" class="work-card__link">詳細を見る &rarr;</a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card__img placeholder placeholder--work placeholder--teal">
+            <span>Project Image</span>
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">LocalStorage</span>
+            </div>
+            <h3 class="work-card__title">ToDoアプリ</h3>
+            <p class="work-card__desc">
+              ローカルストレージを活用したタスク管理アプリ。追加・削除・完了の
+              ステータス管理機能を実装しました。
+            </p>
+            <a href="#" class="work-card__link">詳細を見る &rarr;</a>
+          </div>
+        </article>
+
+        <article class="work-card work-card--wip">
+          <div class="work-card__img placeholder placeholder--work placeholder--orange">
+            <span>Project Image</span>
+          </div>
+          <div class="work-card__body">
+            <div class="work-card__tags">
+              <span class="tag tag--accent">React</span>
+              <span class="tag">CSS</span>
+              <span class="tag">API</span>
+            </div>
+            <h3 class="work-card__title">天気予報アプリ <span class="wip-badge">制作中</span></h3>
+            <p class="work-card__desc">
+              React × 外部APIを使った天気予報アプリ。
+              Hooksの理解を深めるために取り組んでいる進行中のプロジェクトです。
+            </p>
+            <a href="#" class="work-card__link">詳細を見る &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact section section--dark">
+    <div class="container contact__inner">
+      <h2 class="section__title section__title--light">Contact</h2>
+      <p class="contact__desc">
+        お仕事のご依頼・ご相談はお気軽にご連絡ください。<br>
+        お返事は通常2営業日以内にいたします。
+      </p>
+      <a href="mailto:test@example.com" class="contact__email">test@example.com</a>
+      <p class="contact__note">メールでのお問い合わせをお待ちしております。</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p class="footer__copy">&copy; 2024 T.Portfolio. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
