@@ -451,6 +451,7 @@ img { max-width: 100%; display: block; }
 .skill-card__icon--css   { background: #264de4; color: #fff; }
 .skill-card__icon--js    { background: #f7df1e; color: #1e1b4b; }
 .skill-card__icon--react { background: #61dafb; color: #1e1b4b; }
+.skill-card__icon--jquery { background: #0769ad; color: #fff; }
 .skill-card__icon--git   { background: #f05033; color: #fff; }
 .skill-card__icon--figma { background: linear-gradient(135deg, #f24e1e, #a259ff); color: #fff; }
 
